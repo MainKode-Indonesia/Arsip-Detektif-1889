@@ -1,0 +1,6 @@
+{
+  "name": "Arsip Detektif 1889 — Misteri Lingkaran Jam 23:17",
+  "description": "Game detektif interaktif bergaya terminal CRT tahun 80-an dengan teka-teki logika tingkat Sherlock Holmes, petunjuk tersembunyi, alur cerita bercabang, inspeksi bukti 3D, catatan berenkripsi, dan musik lo-fi noir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
